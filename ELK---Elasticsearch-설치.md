@@ -86,3 +86,9 @@ elasticsearch-2.3.3/lib/jna-4.1.0.jar
 [ec2-user@ip-172-31-8-105 local]$ ln -s elasticsearch-2.3.3 elasticsearch
 [ec2-user@ip-172-31-8-105 local]$ cd elasticsearch
 [ec2-user@ip-172-31-8-105 elasticsearch]$
+
+vi config/elasticsearch.yml
+  # `# network.host: 192.168.0.1`의 주석을 풀고 `network.host: 0.0.0.0`으로 변경
+  # 모든 IP에서 접근 가능
+bin/elasticsearch -d
+  # 데몬(백그라운드)로 실행. 옵션 -d를 빼면 터미널 접속해 있는 동안만 실행
