@@ -49,7 +49,10 @@ Warning: Permanently added '52.78.61.62' (ECDSA) to the list of known hosts.
 https://aws.amazon.com/amazon-linux-ami/2016.03-release-notes/
 1 package(s) needed for security, out of 3 available
 Run "sudo yum update" to apply all updates.
-[ec2-user@ip-172-31-8-105 ~]$ ^[[2~
+[ec2-user@ip-172-31-8-105 ~]$ 
+
+
+4) sudo yum update -y
 
 
 
