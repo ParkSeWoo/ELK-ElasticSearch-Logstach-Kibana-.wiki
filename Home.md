@@ -17,3 +17,42 @@ ELK 특징
 • 검색엔진(lucene)이 포함되어 있어, 빠르게 데이터를 검색할 수 있다.
 • 모두 오픈소스이며 자유롭게 사용이 가능하다.
 
+----- 실습 ------
+1) 아마존에서 서버 생성 [추후 작성]
+2) GIT-BASH 키기
+3) kosta@kosta-HP MINGW64 ~
+   $ mkdir ~/elkdev
+  
+   kosta@kosta-HP MINGW64 ~
+   $ cd ~/elkdev/  [ 요기에 키복사 ]
+
+   kosta@kosta-HP MINGW64 ~/elkdev
+
+   $ pwd
+   /c/Users/kosta/elkdev
+
+   kosta@kosta-HP MINGW64 ~/elkdev
+   $ explorer .
+
+[맥북일 경우 권한 변경해야 합니다.]
+kosta@kosta-HP MINGW64 ~/elkdev
+$ ssh -i ~/elkdev/doldol-key.pem ec2-user@52.78.61.62
+The authenticity of host '52.78.61.62 (52.78.61.62)' can't be established.
+ECDSA key fingerprint is SHA256:vGktI12h0FggWHlqZk82U+IITfNHWbDk0yrIWfy5lW4.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '52.78.61.62' (ECDSA) to the list of known hosts.
+
+       __|  __|_  )
+       _|  (     /   Amazon Linux AMI
+      ___|\___|___|
+
+https://aws.amazon.com/amazon-linux-ami/2016.03-release-notes/
+1 package(s) needed for security, out of 3 available
+Run "sudo yum update" to apply all updates.
+[ec2-user@ip-172-31-8-105 ~]$ ^[[2~
+
+
+
+
+
+
